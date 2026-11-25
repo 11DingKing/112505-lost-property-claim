@@ -1,0 +1,5 @@
+{"cursor": 1, "source": "custody", "minute": 8, "payload": {"tag": "tag-11", "from": "site-east", "to": "shuttle-7"}}
+{"cursor": 2, "source": "claims", "minute": 12, "payload": {"id": "claim-1", "request": "counter", "at": "hub-west"}}
+{"cursor": 3, "source": "claims", "minute": 18, "payload": {"id": "claim-1", "request": "courier", "authorization": "a-8"}}
+{"cursor": 4, "source": "claimant", "minute": 25, "payload": {"id": "claim-1", "reported": "different_item"}}
+{"cursor": 5, "source": "tag", "minute": 27, "payload": {"source": "pickup-card", "tag": "tag-11", "correction": "attached_to_other_package", "actual_item": "thing-12"}}

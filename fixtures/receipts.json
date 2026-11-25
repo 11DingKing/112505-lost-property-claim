@@ -1,0 +1,22 @@
+[
+  {
+    "operation": "collect-parcel",
+    "recipient": "courier-a",
+    "delivery": "lost_reply",
+    "receipt": {
+      "parcel": "parcel-7",
+      "picked": true,
+      "holder": "courier-a"
+    }
+  },
+  {
+    "operation": "stop-parcel",
+    "recipient": "courier-a",
+    "delivery": "applied",
+    "receipt": {
+      "parcel": "parcel-7",
+      "received": true,
+      "intercepted": false
+    }
+  }
+]

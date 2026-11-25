@@ -1,0 +1,45 @@
+{
+  "items": {
+    "thing-11": {
+      "public": "灰色布包",
+      "secret": "竹片扣两枚",
+      "holder": "site-east",
+      "tag": "tag-11"
+    },
+    "thing-12": {
+      "public": "灰色布包",
+      "secret": "木扣与绿布签",
+      "holder": "hub-west",
+      "tag": "tag-12"
+    }
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "actor": "guest-u",
+      "candidates": [
+        "thing-11",
+        "thing-12"
+      ],
+      "evidence": "竹片扣两枚"
+    },
+    {
+      "id": "claim-2",
+      "actor": "guest-v",
+      "candidates": [
+        "thing-11",
+        "thing-12"
+      ],
+      "evidence": "木扣与绿布签"
+    }
+  ],
+  "custody_path": [
+    "site-east",
+    "shuttle-7",
+    "hub-west"
+  ],
+  "modes": [
+    "counter",
+    "courier"
+  ]
+}
